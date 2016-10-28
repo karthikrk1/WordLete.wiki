@@ -1,0 +1,1 @@
+WordLete is a word completion game.
